@@ -1,0 +1,7 @@
+[signal arg="creste_scor"]
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Ginny: *meow*
+Ginny: You found me!
+Ginny: I am deaf so I can't really undersand what I'm saying..
+Ginny: But you seem nice!
+[signal arg="deblocare_miscare"]

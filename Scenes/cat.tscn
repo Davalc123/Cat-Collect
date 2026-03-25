@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://dje8yiq6eruyp"]
+
+[ext_resource type="Script" uid="uid://tke3dd5lmjeq" path="res://Scripts/pisica.gd" id="1_j2wod"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v1qfn"]
+size = Vector2(16, 16)
+
+[node name="cat" type="Area2D"]
+script = ExtResource("1_j2wod")
+
+[node name="Collisionshape" type="CollisionShape2D" parent="."]
+position = Vector2(2, -2)
+shape = SubResource("RectangleShape2D_v1qfn")

@@ -1,0 +1,9 @@
+"Biker Joe": I'm trying to find my son, he's wandering somewhere around here.
+"Biker Joe": Have you seen him?
+- Yes, he's south of here
+	"Biker Joe": Thank you so much.
+	"Biker Joe": Since you helped me, I can offer you a piece of advice.
+	"Biker Joe": Bush doesn't know how to ride a bike.
+- Nope
+	"Biker Joe": That's unfortunate.
+[signal arg="deblocare_miscare"]

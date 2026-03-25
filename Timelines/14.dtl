@@ -1,0 +1,13 @@
+[signal arg="creste_scor"]
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Joy: *BZZT*
+Joy: You found me!
+Joy: I wish I was a bee!
+Joy: Or not.
+Joy: I will fly, but I'm too big to fly...
+Joy: Can you make me fly?
+- Yes!
+	Joy: Yaaayyyy!
+- No...
+	Joy: okay...
+[signal arg="deblocare_miscare"]

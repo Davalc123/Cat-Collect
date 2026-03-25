@@ -1,0 +1,46 @@
+join "Gabriel Bush" left
+"Gabriel Bush": Hey, This is me sweetheart, I am REAL.
+"Gabriel Bush": What do you want?
+if {Global.pisici} >= 23.0:
+	"Gabriel Bush": So you've gathered 23 cats, but one is missing?
+	"Gabriel Bush": I wonder what happened to it.
+	- You took it...
+		"Gabriel Bush": Perhaps, who did I take?
+		- Claviatura
+			"Gabriel Bush": I see...
+			"Gabriel Bush": What is my favorite color?
+			- Blue
+				"Gabriel Bush": Nope..
+				leave "Gabriel Bush"
+				[end_timeline]
+			- Brown
+				"Gabriel Bush": Alright.. this is getting creepy..
+				- You are creepy!
+					"Gabriel Bush": STOP IT, or I will drown you in the sea..
+					- Noo.. please don't
+						"Gabriel Bush": Yeah, just get out and leave me ALONE!
+						leave "Gabriel Bush"
+						[end_timeline]
+					- But you're afraid of water
+						"Gabriel Bush": You... how do you even know that....
+						"Gabriel Bush": Anyways, just take your cat and leave me alone..
+						audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+						[signal arg="creste_scor"]
+						[signal arg="deblocare_miscare"]
+			- Black
+				"Gabriel Bush": Nope..
+				leave "Gabriel Bush"
+				[end_timeline]
+		- Mittens
+			"Gabriel Bush": I don't think so..
+			leave "Gabriel Bush"
+			[end_timeline]
+	- I don't know..
+		"Gabriel Bush": Me neither.
+		leave "Gabriel Bush"
+		[end_timeline]
+else:
+	"Gabriel Bush": Come to me when you've found 23 cats, at least.
+	"Gabriel Bush": Until then.
+	leave "Gabriel Bush"
+	[end_timeline]

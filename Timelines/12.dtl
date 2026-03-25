@@ -1,0 +1,8 @@
+[signal arg="creste_scor"]
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Hazel: *meow*
+Hazel: You found me!
+Hazel: I thought you wouldn't search the trees...
+Hazel: I know my name can't really suggest me.
+Hazel: I heard from a cat that the prettiest person has Hazel eyes color, he is in the maze.
+[signal arg="deblocare_miscare"]

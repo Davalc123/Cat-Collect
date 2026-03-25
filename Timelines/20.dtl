@@ -1,0 +1,6 @@
+[signal arg="creste_scor"]
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Rocky: *meow*
+Rocky: How did you even find me?
+Rocky: I suppose I should have found another rock....
+[signal arg="deblocare_miscare"]

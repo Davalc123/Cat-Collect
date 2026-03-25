@@ -1,0 +1,13 @@
+[signal arg="creste_scor"]
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Koda: *meow*
+Koda: You found me!
+Koda: I wish I had some fatty tuna..
+Koda: Or not.
+Koda: I don't even know...
+Koda: Can you bring me some?
+- Yes!
+	Koda: Yaaayyyy! Thanks!
+- No...
+	Koda: okay...
+[signal arg="deblocare_miscare"]

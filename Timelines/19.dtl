@@ -1,0 +1,6 @@
+[signal arg="creste_scor"]
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Zuts: *meow*
+Zuts: You found me!
+Zuts: I'm too lazy to get up, just take me.
+[signal arg="deblocare_miscare"]

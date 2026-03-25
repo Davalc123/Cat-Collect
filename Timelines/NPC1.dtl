@@ -1,0 +1,27 @@
+if {Global.pisici} <= 23.0:
+	"Farmer Josh": Hi
+	"Farmer Josh": I lost all 24 of my cats....
+	"Farmer Josh": ...
+	- I don't care
+		"Farmer Josh": I should have expected it....
+	- I will help you find them
+		"Farmer Josh": Thank you very much you kind soul...
+		"Farmer Josh": It will be worth it, I promise you.
+		"Farmer Josh": Also keep in mind that one of them was stolen by Bush.
+		- Who?
+			"Farmer Josh": Gabriel Bush.
+			"Farmer Josh": Basically a very creepy poor romanian kid. The only problem is he has no vac ban
+			"Farmer Josh": He kidnapped "Claviatura" to use her hair to extend his bush....
+			"Farmer Josh": Sick man, huh?
+		- Gabi?
+			"Farmer Josh": Yes, he goes by the name Gabriel Bush.
+			"Farmer Josh": Basically a very creepy poor romanian kid. The only problem is he has no vac ban
+			"Farmer Josh": He kidnapped "Claviatura" to use her hair to extend his bush....
+			"Farmer Josh": Sick man, huh?
+		"Farmer Josh": Anyways, you should keep in mind that he might ask you questions.
+		"Farmer Josh": Try to answer it right, he will know if something is incorrect and he might leave my cat furless...
+	[signal arg="deblocare_miscare"]
+elif {Global.pisici} == 24.0:
+	"Farmer Josh": So you did find them all!
+	"Farmer Josh": Ty
+	[signal arg="deblocare_miscare"]

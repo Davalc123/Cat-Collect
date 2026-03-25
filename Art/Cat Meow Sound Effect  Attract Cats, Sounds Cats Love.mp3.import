@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c8sx4jqo27p8w"
+path="res://.godot/imported/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3-2ad733e4c6bbdf493fbb4c339546eea3.mp3str"
+
+[deps]
+
+source_file="res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+dest_files=["res://.godot/imported/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3-2ad733e4c6bbdf493fbb4c339546eea3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

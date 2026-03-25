@@ -1,0 +1,13 @@
+[signal arg="creste_scor"]
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Nova: *meow*
+Nova: SURPRISE! 
+Nova: You actually found me! I bet Luna told you I was hiding here by the fences.
+Nova: She's always so "mystical" and slow... but I'm the real star of this family!
+Nova: Did you see how fast I was hiding? I'm like a supernova!
+- You're definitely faster than Luna.
+	Nova: Haha, I know, right? She spends too much time staring at the moon. Let's go!
+- Slow down, Nova!
+	Nova: No way! We have 24 cats to find and I want to be the first one in your collection!
+Nova: Follow me! Well... technically I'm following you, but you get the idea!
+[signal arg="deblocare_miscare"]

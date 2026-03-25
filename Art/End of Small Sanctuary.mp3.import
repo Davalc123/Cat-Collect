@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ctdo3ryepg8qv"
+path="res://.godot/imported/End of Small Sanctuary.mp3-f66434900a2bf9d49236781c653c08e8.mp3str"
+
+[deps]
+
+source_file="res://Art/End of Small Sanctuary.mp3"
+dest_files=["res://.godot/imported/End of Small Sanctuary.mp3-f66434900a2bf9d49236781c653c08e8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

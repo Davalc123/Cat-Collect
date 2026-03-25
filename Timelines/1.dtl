@@ -1,0 +1,9 @@
+[signal arg="creste_scor"]
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Mittens: *meow*
+Mittens: You found me!
+Mittens: My little sister is by the beach.
+Mittens: I don't know where Claviatura is....
+Mittens: So, you have to use WASD to walk and E to interact with other people.
+Mittens: Try it with the man here, he is my owner!
+[signal arg="deblocare_miscare"]

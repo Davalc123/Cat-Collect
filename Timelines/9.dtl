@@ -1,0 +1,10 @@
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Eri: *meow*
+Eri: You found me!
+Eri: I was playing with a bug, but it flew too high.
+Eri: Are you ready for an adventure? I'm always ready to explore this land.
+- Sure
+- Let's go
+Eri: That's the answer I was looking for!
+[signal arg="creste_scor"]
+[signal arg="deblocare_miscare"]

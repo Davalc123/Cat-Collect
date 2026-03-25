@@ -1,0 +1,8 @@
+Gustavo: This beach is so small, isn't it?
+Gustavo: So you're looking for the cats?
+Gustavo: I don't know much about them, my sight and hearing got bad over the years.
+- Do you know anything about BUSH?
+	Gustavo: Gabriel Bush? I know something.
+	Gustavo: This is common knowledge but his greatest fear is WATER.
+	Gustavo: Do you think he showers..? Like ever?
+[signal arg="deblocare_miscare"]

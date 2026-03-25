@@ -1,0 +1,8 @@
+[signal arg="creste_scor"]
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Willow: *meow*
+Willow: I like this beach, but I hope I don't get sprayed.
+Willow: You won't spray me, will you?
+- No
+Willow: Thanks!
+[signal arg="deblocare_miscare"]

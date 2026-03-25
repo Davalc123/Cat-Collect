@@ -1,0 +1,14 @@
+[signal arg="creste_scor"]
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Luna: *meow*
+Luna: You found me!
+Luna: *stares at the sky*
+Luna: Oh, hello traveler. You found me right as the stars were aligning.
+Luna: They say my fur was woven from the night sky itself.
+Luna: Do you ever feel like we are just small pixels in a giant game?
+- Sometimes...
+	Luna: I knew you were deep. Let's find the others before the moon sets.
+- You're just a cat, Luna.
+	Luna: And you are just a human with no sense of wonder. Typical.
+Luna: My sister is hiding somewhere around the fences.
+[signal arg="deblocare_miscare"]

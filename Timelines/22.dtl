@@ -1,0 +1,6 @@
+[signal arg="creste_scor"]
+audio "res://Art/Cat Meow Sound Effect  Attract Cats, Sounds Cats Love.mp3"
+Trix: *meow*
+Trix: You found me!
+Trix: Do you have any sticks?
+[signal arg="deblocare_miscare"]
